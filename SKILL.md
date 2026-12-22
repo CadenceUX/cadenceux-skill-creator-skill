@@ -16,7 +16,7 @@ compatibility: >-
   Cowork.
 metadata:
   author: Darrin Southern, CadenceUX
-  version: "2.4.3"
+  version: "2.4.4"
 ---
 
 # CadenceUX Skill Creator
@@ -342,7 +342,7 @@ three models. What changes is whose name is on it.
   ADK can read or change the file directly, defer to it rather than generating clipboard XML
   or copy-paste snippets.
 - Every published skill carries a skill update self-check (the repo's `raw/main/VERSION`, once
-  per session) that defers to `cadenceux-dx`'s stack check when that's installed.
+  per session) that defers to `fmp-dev-orchestrator`'s stack check when that's installed.
 - Preview programs: never publish preview version numbers (builds from a Claris preview
   program, such as the ADT preview before ADK shipped, or preview FileMaker Pro builds) in skill
   files, changelogs, evals or release notes. Report them to the user from their own install only.

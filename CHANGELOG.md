@@ -1,5 +1,18 @@
 # CHANGELOG — cadenceux-skill-creator
 
+## [2.4.4] — 2026-12-22
+
+`fmp-dev-orchestrator` owns routing and the stack check again; `cadenceux-dx` is retired.
+
+### Changed
+
+- Conventions, the release steps, the checklist and the `retire-skill` eval name
+  `fmp-dev-orchestrator` in place of `cadenceux-dx`.
+
+### Verified
+
+- `validate_skill.py` clean. Evals not re-run: only a skill name changed.
+
 ## [2.4.3] — 2026-11-19
 
 `cadenceux-dx` replaces the retired `fmp-dev-orchestrator`, and Claris's public FileMaker
