@@ -7,7 +7,7 @@ with the packaging and publishing conventions CadenceUX uses for its Claris File
 
 Built and maintained by [Darrin Southern](https://www.linkedin.com/in/darrin-southern/) from [CadenceUX](https://cadenceux.com.au).
 
-**Learn more:** [Lesson 06: Test a FileMaker Skill: Evals and Baselines](https://www.cadenceux.com.au/academy/test-filemaker-skill-evals) and [Lesson 09: Ship Updates to a Published FileMaker Skill](https://www.cadenceux.com.au/academy/share-filemaker-skill-github), in the free Train Your FileMaker AI Agent class.
+**Learn more:** every CadenceUX skill, and how to install it, is on the [CadenceUX Community page](https://www.cadenceux.com.au/community).
 
 ---
 
